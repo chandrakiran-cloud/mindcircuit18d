@@ -37,7 +37,7 @@
 <body>
 
     <div class="container">
-        <h1>J DEVELOPER</h1>
+        <h1>XML Application</h1>
         <p>Welcome to J Developer World!</p>
         <p>Learn | Develop | Deploy</p>
     </div>

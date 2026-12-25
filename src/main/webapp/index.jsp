@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>AWS+DEVOPS+AIOPS</h1>
+<h1>ORACLE SOA</h1>
 
 
 

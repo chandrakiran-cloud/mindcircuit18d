@@ -37,9 +37,9 @@
 <body>
 
     <div class="container">
-        <h1>XML Application</h1>
-        <p>Welcome to J Developer World!</p>
-        <p>Learn | Develop | Deploy</p>
+        <h1>SOA</h1>
+        <p>Welcome to XML World!</p>
+        <p>Source | Desingn | Deploy | Test</p>
     </div>
 
 </body>

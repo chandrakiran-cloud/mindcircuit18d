@@ -38,7 +38,7 @@
 
     <div class="container">
         <h1>SOA</h1>
-        <p>Welcome to XML World 1.0!</p>
+        <p>Welcome to XML World 2.0!</p>
         <p>Source | Desingn | Deploy | Test</p>
     </div>
 

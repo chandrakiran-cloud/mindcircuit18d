@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>devops</artifactId>
+    <artifactId>Oracle</artifactId>
     <version>12.2.1.0-Jdevloper</version>
     <packaging>war</packaging>
 

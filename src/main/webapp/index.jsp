@@ -37,7 +37,7 @@
 <body>
 
     <div class="container">
-        <h1>SOA</h1>
+        <h1>ORACLE SOA</h1>
         <p>Welcome to XML World 3.0!</p>
         <p>Source | Desingn | Deploy | Test</p>
     </div>

@@ -1,0 +1,33 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Github clone') {
+            steps {
+                echo 'Clone the code from Github'
+				git branch: 'main', 
+				url: 'https://github.com/chandrakiran-cloud/mindcircuit18d.git'
+            }
+        }
+		
+		stage('Build maven') {
+            steps {
+                echo 'Maven build for artifact'
+				sh 'mvn clean install'
+            }
+        }
+		
+		stage('Tomcat deploy') {
+            steps {
+                echo 'Deploy the war file in tomcat server'
+				deploy adapters: [tomcat9(alternativeDeploymentContext: '', 
+				credentialsId: 'tomcat', 
+				path: '', 
+				url: 'http://16.178.220.30:8081')], 
+				contextPath: 'Soa Suite 3.1', 
+				onFailure: false, 
+				war: '**/*.war'
+            }
+        }
+    }
+}
